@@ -1,8 +1,6 @@
 module github.com/fogfactory/pipe
 
-go 1.21
-
-toolchain go1.23.2
+go 1.25.0
 
 require (
 	github.com/maxatome/go-testdeep v1.16.0
@@ -13,6 +11,6 @@ require (
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	golang.org/x/exp v0.0.0-20231219180239-dc181d75b848 // indirect
-	golang.org/x/sync v0.11.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
